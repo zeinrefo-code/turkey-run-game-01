@@ -1,6 +1,10 @@
 # Gobble Dash — The Turkey's Great Escape
 
-A Thanksgiving escape runner for make.fun's `turkey-run-game-01` bounty.
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/zeinrefo-code/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/zeinrefo-code/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+A Thanksgiving escape runner for [make.fun's `turkey-run-game-01` bounty](https://make.fun/bounty/turkey-run-game-01).
 The turkey has one job: outrun the farmer, jump the fences, duck the
 carving knife, dodge the oven — and reach the forest gate at 1000 m before
 becoming dinner.
